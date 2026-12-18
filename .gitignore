@@ -1,0 +1,6 @@
+# local ignores - telenar6
+bin/
+*.test
+.env.local
+*.log
+dist/
